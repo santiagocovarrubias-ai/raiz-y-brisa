@@ -123,3 +123,7 @@ p { margin: 0 0 1rem; }
   font-size: 1rem;
   text-align: center;
 }
+
+/* Enlaces de texto secundarios (no compiten con el botón principal) */
+.seccion a:not(.btn) { color: var(--texto); font-weight: 600; }
+.enlace { display: inline-flex; align-items: center; min-height: 44px; }
