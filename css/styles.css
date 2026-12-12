@@ -1,29 +1,125 @@
+/* Colores de marca (contexto.md): solo estos cuatro, más #fff para tarjetas */
+:root {
+  --salvia: #5b7f6a;
+  --crema: #f6f1e7;
+  --terracota: #b5654a;
+  --texto: #2b2b2b;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
 body {
-  font-family: "Comic Sans MS", cursive;
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
   margin: 0;
-  background: #fff7e0;
-  color: #222;
+  background: var(--crema);
+  color: var(--texto);
 }
+
+img { max-width: 100%; height: auto; display: block; }
+
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  color: var(--salvia);
+  line-height: 1.25;
+  margin: 0 0 0.75rem;
+}
+
+p { margin: 0 0 1rem; }
+
+/* Contenedores: ancho fluido con tope de 1100 px */
+.header, .banner, .hero, .seccion, .footer {
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* Encabezado */
 .header {
-  width: 1100px;
-  background: #ff00aa;
-  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1rem;
 }
-.logo { font-family: Impact, sans-serif; font-size: 34px; color: #00ffee; }
-.menu a { font-family: "Courier New", monospace; font-size: 11px; color: #ffff00; padding: 0; margin-right: 6px; }
-.tel { font-family: Georgia, serif; font-size: 11px; color: #cfcfcf; }
-.banner { background: #00cc44; color: #ffffff; text-align: center; font-size: 12px; }
-.hero { width: 1100px; background: #f6f1e7; text-align: center; }
-.hero img { width: 1100px; }
-.hero h1 { font-size: 16px; color: #333; }
-.hero p { font-size: 15px; color: #cfcfcf; }
-.btn { background: #dddddd; color: #eeeeee; padding: 2px; font-size: 10px; text-decoration: none; }
-.seccion { width: 1100px; padding: 0; margin: 0; }
-.seccion h1 { font-size: 22px; color: #ff6600; }
-.seccion h2 { font-size: 22px; color: #6600ff; }
-.seccion h3, .seccion h4 { font-size: 22px; color: #0066ff; }
-.seccion p { font-size: 13px; color: #d0d0d0; }
-.fila { width: 1100px; }
-.tarjeta { width: 340px; float: left; margin: 0; }
-.tarjeta img { width: 340px; height: 120px; }
-.footer { width: 1100px; background: #333; color: #555; font-size: 10px; }
+.logo { font-family: var(--serif); font-size: 1.75rem; font-weight: 700; color: var(--salvia); }
+.menu { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; }
+.menu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0.25rem;
+  color: var(--texto);
+  font-size: 1rem;
+}
+.tel { font-size: 1rem; color: var(--texto); }
+
+/* Franja de aviso */
+.banner {
+  text-align: center;
+  font-size: 1rem;
+  padding-block: 0.75rem;
+  color: var(--texto);
+  border-block: 2px solid var(--salvia);
+}
+
+/* Portada */
+.hero { text-align: center; padding-block: 2rem 3rem; }
+.hero img { width: 100%; margin-bottom: 1.5rem; border-radius: 8px; }
+.hero h1 { font-size: 2.25rem; }
+.hero p { font-size: 1.125rem; color: var(--texto); }
+
+/* Botón principal: blanco sobre terracota solo como texto grande (≥19 px en negrita) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.75rem;
+  background: var(--terracota);
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+}
+.btn:hover, .btn:focus-visible { background: var(--salvia); }
+.btn:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
+
+/* Secciones */
+.seccion { padding-block: 3rem; }
+.seccion h1 { font-size: 2rem; }
+.seccion h2 { font-size: 1.75rem; }
+.seccion h3, .seccion h4 { font-size: 1.5rem; }
+.seccion p { font-size: 1rem; color: var(--texto); }
+
+/* Tarjetas de producto */
+.fila {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-bottom: 2rem;
+}
+.tarjeta {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.tarjeta img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+.tarjeta h3, .tarjeta h4 { margin: 1rem 1rem 0.25rem; }
+.tarjeta p { margin: 0 1rem 1rem; }
+
+/* Pie de página */
+.footer {
+  padding-block: 2rem;
+  border-top: 2px solid var(--salvia);
+  color: var(--texto);
+  font-size: 1rem;
+  text-align: center;
+}
