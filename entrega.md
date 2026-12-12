@@ -99,7 +99,7 @@ Fórmula de `contexto.md`: margen = (precio − costo de producción − comisi�
 
 \*Suponiendo que se le cobran $95 de envío a la clienta y que la comisión se calcula solo sobre el precio del producto.
 
-Conclusión: "envío gratis en **todos** los pedidos" no cumple la condición de la propia dueña (mínimo 30 %). Con un jabón solo se pierde dinero, y con una crema sola el margen es de 22 %. Solo el set de regalo lo aguanta. Una alternativa que sí cumple es ofrecer envío gratis a partir de un monto mínimo, por ejemplo $540 (el precio del set), y cobrar $95 de envío por debajo de ese monto. Habría que confirmar el umbral con Lucía antes de publicarlo. Esto es una recomendación y todavía no se aplicó en el sitio.
+Conclusión: "envío gratis en **todos** los pedidos" no cumple la condición de la propia dueña (mínimo 30 %). Con un jabón solo se pierde dinero, y con una crema sola el margen es de 22 %. Solo el set de regalo lo aguanta. Una alternativa que sí cumple es ofrecer envío gratis a partir de un monto mínimo, por ejemplo $540 (el precio del set), y cobrar $95 de envío por debajo de ese monto. Esto ya se aplicó: el sitio original decía "ENVÍO GRATIS EN TODOS LOS PEDIDOS" y en el commit 895781f se cambió por "Envío gratis en pedidos desde $540. En pedidos menores, el envío cuesta $95." Falta que Lucía confirme el umbral de $540.
 
 ### 5. Enlaces (rotos o mal escritos)
 
